@@ -110,3 +110,330 @@
   .frame-4 .wish-grid { top: 22%; }
   .frame-4 .wish-card, .frame-4 .wish-card:last-child { min-height: clamp(82px, 13vh, 108px); }
 }
+
+/* Let the four containers baked into the mobile artwork remain the only panels. */
+@media (max-width: 700px) {
+  .frame-4 .wish-card, .frame-4 .wish-card:last-child {
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    backdrop-filter: none;
+  }
+  .frame-4 .wish-card.chosen, .frame-4 .wish-card:hover {
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+  }
+}
+
+/* Keep the note copy inside the paper area on phone screens. */
+@media (max-width: 700px) {
+  .frame-3 .frame3-message {
+    left: 40%;
+    top: 29%;
+    width: 39%;
+    height: 43%;
+    padding: 0;
+    overflow: hidden;
+  }
+  .frame-3 .frame3-message p {
+    width: 100%;
+    max-width: 100%;
+    font-size: clamp(11px, 2.8vw, 14px);
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+  }
+  .frame-3 .frame3-flourish { margin-top: 4px; }
+}
+
+@media (max-width: 380px) {
+  .frame-3 .frame3-message { left: 39%; width: 41%; }
+  .frame-3 .frame3-message p { font-size: 11px; }
+}
+
+/* Stack the photo and letter copy on narrow phone screens. */
+@media (max-width: 430px) {
+  .frame-3 .frame3-polaroid {
+    left: 39%;
+    top: 24%;
+    width: 23%;
+    height: 17%;
+    padding: 1.2% 1.2% 5.5%;
+    transform: rotate(-8deg);
+  }
+  .frame-3 .frame3-message {
+    left: 22%;
+    top: 42%;
+    width: 56%;
+    height: 36%;
+    padding: 0;
+    overflow: hidden;
+    justify-content: flex-start;
+  }
+  .frame-3 .frame3-message p {
+    font-size: clamp(11px, 3vw, 12px);
+    line-height: 1.38;
+    text-align: left;
+    overflow-wrap: anywhere;
+  }
+  .frame-3 .frame3-flourish {
+    margin-top: 5px;
+    font-size: 25px;
+  }
+}
+
+/* Use a readable dark letter panel on narrow phones. */
+@media (max-width: 430px) {
+  .frame-3 .frame3-polaroid {
+    left: 7%;
+    top: 31%;
+    width: 29%;
+    height: 30%;
+    padding: 1.5% 1.5% 6%;
+    background: #f7e4df;
+    transform: rotate(-8deg);
+  }
+  .frame-3 .frame3-message {
+    left: 40%;
+    top: 30%;
+    width: 53%;
+    height: 43%;
+    padding: 12px 10px;
+    overflow: auto;
+    justify-content: center;
+    background: rgba(17, 10, 25, .88);
+    border: 1px solid rgba(255, 207, 223, .65);
+    border-radius: 12px;
+    box-shadow: 0 8px 26px rgba(0, 0, 0, .42);
+    transform: rotate(-1deg);
+  }
+  .frame-3 .frame3-message p {
+    width: 100%;
+    max-width: 100%;
+    color: #fff1f5;
+    font-size: clamp(12px, 3.2vw, 14px);
+    line-height: 1.45;
+    text-align: left;
+    overflow-wrap: normal;
+  }
+  .frame-3 .frame3-flourish {
+    color: #ffc4d5;
+    border-color: #ffc4d5;
+    margin-top: 8px;
+  }
+}
+
+/* Keep the photo-left, letter-right composition at every phone size. */
+@media (max-width: 700px) {
+  .frame-3 .frame3-polaroid {
+    left: 10%;
+    top: 25%;
+    width: 25%;
+    height: 36%;
+    padding: 1.2% 1.2% 5.5%;
+    background: transparent;
+    transform: rotate(-8deg);
+  }
+  .frame-3 .frame3-message {
+    left: 40%;
+    top: 34%;
+    width: 39%;
+    height: 34%;
+    padding: 0;
+    overflow: hidden;
+    justify-content: center;
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    transform: rotate(-1deg);
+  }
+  .frame-3 .frame3-message p {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    color: #24151c;
+    font-size: clamp(10px, 2.9vw, 14px);
+    line-height: 1.42;
+    text-align: left;
+    overflow-wrap: normal;
+  }
+  .frame-3 .frame3-flourish {
+    margin-top: 5px;
+    color: #8c263f;
+    border-color: #8c263f;
+  }
+}
+
+@media (max-width: 380px) {
+  .frame-3 .frame3-polaroid { left: 8%; width: 26%; }
+  .frame-3 .frame3-message { left: 38%; width: 41%; }
+  .frame-3 .frame3-message p { font-size: 10px; }
+}
+
+/* Keep the photo inside the polaroid and the copy entirely on the letter. */
+@media (max-width: 700px) {
+  .frame-3 .frame3-polaroid {
+    left: 16%;
+    top: 25%;
+    width: 19%;
+    height: 32%;
+    padding: 1.1% 1.1% 5.5%;
+    transform: rotate(-9deg);
+  }
+  .frame-3 .frame3-polaroid img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .frame-3 .frame3-message {
+    left: 42%;
+    top: 38%;
+    width: 36%;
+    height: 32%;
+    transform: none;
+  }
+  .frame-3 .frame3-message p {
+    font-size: clamp(10px, 2.8vw, 13px);
+    line-height: 1.4;
+  }
+}
+
+@media (max-width: 380px) {
+  .frame-3 .frame3-polaroid {
+    left: 16%;
+    top: 25%;
+    width: 19%;
+    height: 32%;
+  }
+  .frame-3 .frame3-message {
+    left: 42%;
+    top: 38%;
+    width: 36%;
+    height: 32%;
+  }
+}
+
+/* Contain the photograph within the polaroid opening, preserving its frame. */
+.frame-3 .frame3-polaroid {
+  overflow: hidden;
+}
+.frame-3 .frame3-polaroid img {
+  position: absolute;
+  left: 10%;
+  right: 10%;
+  top: 7%;
+  bottom: 23%;
+  width: auto;
+  height: auto;
+  object-fit: cover;
+}
+@media (max-width: 700px) {
+  .frame-3 .frame3-polaroid {
+    left: 11%;
+    top: 25%;
+    width: 25%;
+    height: 35%;
+    padding: 0;
+    overflow: hidden;
+  }
+  .frame-3 .frame3-polaroid img {
+    left: 13%;
+    right: 13%;
+    top: 7%;
+    bottom: 23%;
+  }
+}
+@media (max-width: 380px) {
+  .frame-3 .frame3-polaroid { left: 11%; width: 25%; }
+}
+
+/* Show the whole supplied portrait in the polaroid without the brightening wash. */
+.frame-3 .frame3-polaroid img {
+  object-fit: contain;
+  object-position: center;
+  background: #17111d;
+  filter: none;
+}
+
+/* Give the portrait a definite box so object-fit can show the complete image. */
+.frame-3 .frame3-polaroid img {
+  position: absolute;
+  left: 13%;
+  top: 7%;
+  right: auto;
+  bottom: auto;
+  width: 74%;
+  height: 70%;
+  display: block;
+  object-fit: contain;
+  object-position: center;
+  background: #17111d;
+  filter: none;
+}
+
+/* Fill the baked polaroid photo opening on narrow screens. */
+@media (max-width: 700px) {
+  .frame-3 .frame3-polaroid {
+    left: 20%;
+    top: 25%;
+    width: 58%;
+    height: 60%;
+    padding: 0;
+    overflow: hidden;
+    background: transparent;
+    transform: rotate(-8deg);
+  }
+  .frame-3 .frame3-polaroid img {
+    left: 2%;
+    top: 2%;
+    right: auto;
+    bottom: auto;
+    width: 96%;
+    height: 96%;
+    object-fit: cover;
+    object-position: center;
+    background: transparent;
+  }
+  .frame-3 .frame3-polaroid span { display: none; }
+}
+
+/* Final phone layout: photo in the left polaroid, copy on the right paper. */
+@media (max-width: 700px) {
+  .frame-3 .frame3-polaroid {
+    left: 13%;
+    top: 26%;
+    width: 25%;
+    height: 35%;
+    padding: 0;
+    overflow: hidden;
+    background: transparent;
+    transform: rotate(-8deg);
+  }
+  .frame-3 .frame3-polaroid img {
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    background: transparent;
+  }
+  .frame-3 .frame3-message {
+    left: 42%;
+    top: 37%;
+    width: 36%;
+    height: 33%;
+    overflow: hidden;
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+    transform: none;
+  }
+  .frame-3 .frame3-message p {
+    color: #24151c;
+    font-size: clamp(10px, 2.8vw, 13px);
+    line-height: 1.4;
+  }
+}
