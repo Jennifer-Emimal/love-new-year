@@ -85,3 +85,28 @@
   .frame-5 .final-note { top: 42%; }
   .frame-5 .final-love { top: 69%; }
 }
+
+/* Mobile refinements for the wishes and note frames. */
+@media (max-width: 700px) {
+  .frame-3 .frame3-polaroid { left: 7%; top: 25%; width: 28%; height: 30%; }
+  .frame-3 .frame3-message { left: 39%; top: 28%; width: 53%; height: 43%; padding: 4px; overflow: visible; }
+  .frame-3 .frame3-message p { font-size: clamp(12px, 3.25vw, 15px); line-height: 1.42; }
+  .frame-3 .frame3-flourish { margin-top: 5px; }
+
+  .frame-4 .wish-grid { top: 27%; row-gap: clamp(8px, 1.8vh, 14px); }
+  .frame-4 .wish-card, .frame-4 .wish-card:last-child {
+    min-height: clamp(92px, 14.5vh, 128px);
+    padding: 8px 5px;
+  }
+  .frame-4 .wish-card svg { width: clamp(24px, 6vw, 30px); height: clamp(24px, 6vw, 30px); }
+  .frame-4 .wish-card small { max-width: 100%; }
+}
+
+@media (max-height: 700px) and (max-width: 700px) {
+  .frame-3 .frame3-title { top: 5%; }
+  .frame-3 .frame3-polaroid { top: 20%; height: 31%; }
+  .frame-3 .frame3-message { top: 23%; height: 40%; }
+  .frame-4 .wish-heading { top: 8%; }
+  .frame-4 .wish-grid { top: 22%; }
+  .frame-4 .wish-card, .frame-4 .wish-card:last-child { min-height: clamp(82px, 13vh, 108px); }
+}
