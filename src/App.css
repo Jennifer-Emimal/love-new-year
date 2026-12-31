@@ -437,3 +437,100 @@
     line-height: 1.4;
   }
 }
+
+/* Give the wishes frame a clear, compact card layout on phones. */
+@media (max-width: 700px) {
+  .frame-4 .wish-heading {
+    top: 9%;
+    font-size: clamp(34px, 8.5vw, 48px);
+    line-height: 1.05;
+    padding-inline: 12px;
+  }
+  .frame-4 .wish-grid {
+    top: 25%;
+    width: min(90vw, 430px);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .frame-4 .wish-card,
+  .frame-4 .wish-card:last-child {
+    display: flex;
+    width: auto;
+    min-width: 0;
+    min-height: clamp(90px, 14vh, 116px);
+    height: auto;
+    padding: 9px 6px;
+    gap: 6px;
+    grid-column: auto;
+    justify-self: stretch;
+    border: 1px solid rgba(255, 198, 219, .62);
+    border-radius: 15px;
+    background: rgba(30, 15, 37, .78);
+    box-shadow: 0 6px 18px rgba(8, 4, 17, .38), inset 0 0 16px rgba(255, 153, 190, .08);
+    backdrop-filter: blur(5px);
+  }
+  .frame-4 .wish-card:last-child {
+    grid-column: 1 / -1;
+    width: calc(50% - 5px);
+    justify-self: center;
+  }
+  .frame-4 .wish-card svg {
+    width: 28px;
+    height: 28px;
+  }
+  .frame-4 .wish-card>span {
+    font-size: clamp(12px, 3.4vw, 15px);
+    line-height: 1.25;
+  }
+  .frame-4 .wish-card small {
+    font-size: 10px;
+    line-height: 1.3;
+  }
+}
+
+/* Use the four containers in the artwork; do not draw a second card set. */
+@media (max-width: 700px) {
+  .frame-4 .wish-card,
+  .frame-4 .wish-card:last-child,
+  .frame-4 .wish-card:hover,
+  .frame-4 .wish-card.chosen {
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    backdrop-filter: none;
+  }
+}
+
+/* Bright outline containers for the mobile wishes. */
+@media (max-width: 700px) {
+  .frame-4 .wish-card,
+  .frame-4 .wish-card:last-child {
+    border: 1px solid rgba(255, 193, 221, .82);
+    border-radius: 15px;
+    background: rgba(25, 12, 34, .16);
+    box-shadow: 0 0 7px rgba(255, 129, 185, .45), inset 0 0 8px rgba(255, 180, 210, .12);
+    backdrop-filter: none;
+  }
+  .frame-4 .wish-card.chosen,
+  .frame-4 .wish-card:hover {
+    border-color: #ffe0eb;
+    background: rgba(40, 16, 42, .26);
+    box-shadow: 0 0 12px rgba(255, 143, 194, .75), inset 0 0 10px rgba(255, 180, 210, .16);
+  }
+}
+
+/* Keep the bright wish containers consistent at every viewport size. */
+.frame-4 .wish-card {
+  border: 1px solid rgba(255, 193, 221, .82);
+  border-radius: 18px;
+  background: rgba(25, 12, 34, .2);
+  box-shadow: 0 0 9px rgba(255, 129, 185, .48), inset 0 0 12px rgba(255, 180, 210, .12);
+  backdrop-filter: blur(3px);
+}
+.frame-4 .wish-card.chosen,
+.frame-4 .wish-card:hover {
+  border-color: #ffe0eb;
+  background: rgba(40, 16, 42, .3);
+  box-shadow: 0 0 16px rgba(255, 143, 194, .75), inset 0 0 14px rgba(255, 180, 210, .16);
+}
